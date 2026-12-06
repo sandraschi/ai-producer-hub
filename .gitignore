@@ -8,3 +8,9 @@ __pycache__/
 # on every pack. Never hand-edit, never commit.
 mcpb/src/
 
+
+# Fleet backup artifacts (BUG-097; see mcp-central-docs/standards/GIT_AND_GITHUB.md)
+*.bak
+*.bak.*
+*.bak-*
+*.bak-sync
