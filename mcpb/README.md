@@ -4,18 +4,18 @@ AI Music Producer - Generate, Mix, Master, Stream (VirtualDJ + LeVo AI + Plex + 
 
 ## Usage
 
-Add to \claude_desktop_config.json\:
-\\\json
+Add to `claude_desktop_config.json`:
+```json
 {
   "mcpServers": {
     "ai-producer-hub": {
       "command": "uv",
-      "args": ["run", "--directory", "\D:\Dev\repos", "python", "-m", "ai_producer_hub"],
-      "env": { "PYTHONPATH": "\D:\Dev\repos/src" }
+      "args": ["run", "--directory", "${__dirname}", "python", "-m", "ai_producer_hub"],
+      "env": { "PYTHONPATH": "${__dirname}/src" }
     }
   }
 }
-\\\
+```
 
 ## Tools
 
